@@ -1,0 +1,28 @@
+/* Fuente Inter */
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* Estilos específicos para el área de código */
+#code-input {
+    min-height: 300px;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: #1f2937; /* Gris oscuro */
+    color: #f3f4f6; /* Texto claro */
+    padding: 16px;
+    tab-size: 4;
+    caret-color: #60a5fa; /* Cursor azul claro */
+}
+
+#results-output {
+    min-height: 200px;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    white-space: pre; /* Respeta los espacios y saltos de línea */
+    overflow-x: auto;
+}

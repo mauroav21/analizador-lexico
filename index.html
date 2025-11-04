@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador Léxico Web</title>
+    <!-- Incluir Tailwind CSS para estilos modernos y responsivos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Enlace al archivo de estilos personalizados -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl p-6">
+        <header class="mb-6 border-b pb-4">
+            <h1 class="text-3xl font-bold text-blue-600">Analizador Léxico</h1>
+            <p class="text-gray-500">Proyecto 2 - Análisis de Tokens (Implementación Web)</p>
+        </header>
+
+        <section class="mb-6">
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Código Fuente</h2>
+            <textarea id="code-input" class="w-full rounded-lg border-2 border-gray-300 focus:ring-blue-500 focus:border-blue-500" placeholder="Pega aquí el código a analizar (Ejemplo: if variable > 10 then 5 * 2)"></textarea>
+            
+            <div class="mt-4 flex flex-col sm:flex-row justify-between items-center">
+                <button id="analyze-button" class="w-full sm:w-auto px-6 py-2 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition duration-150 shadow-md">
+                    Analizar Léxicamente
+                </button>
+                <button id="clear-button" class="w-full sm:w-auto px-6 py-2 mt-2 sm:mt-0 bg-gray-400 text-white font-semibold rounded-lg hover:bg-gray-500 transition duration-150 shadow-md sm:ml-4">
+                    Limpiar
+                </button>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Resultados del Análisis (Tipo, Token, Número Token, Valor, Línea)</h2>
+            <div id="results-output" class="w-full rounded-lg border border-gray-400 p-4 overflow-y-auto">
+                <!-- Aquí se mostrarán los resultados -->
+                El resultado aparecerá aquí después de analizar el código.
+            </div>
+        </section>
+    </div>
+
+    <!-- Enlace al archivo de lógica JavaScript -->
+    <script src="lexer.js"></script>
+</body>
+</html>
