@@ -27,12 +27,10 @@ const TABLA_TOKENS = {
 
 // Función auxiliar para formatear la salida en la tabla
 function formatResult(tipo, simbolo, numeroToken, valorToken, numLinea) {
-    // Determina el valor interno del token (-1: no aplica, -2: ID/Genérico, -3: CTE)
-    let valorID = (tipo === 'Identificador' || tipo === 'Constante') ? '-2' : '-1';
-    if (tipo.startsWith('Constante')) valorID = '-3'; 
-
+    let valorID = (tipo === 'Identificador') ? '-2' : '-1';
     return `${tipo.padEnd(25)} | ${simbolo.padEnd(15)} | ${String(numeroToken).padEnd(5)} | ${valorID.padEnd(5)} | Línea ${numLinea}`;
 }
+
 
 // 2. FUNCIÓN PRINCIPAL DE ANÁLISIS LÉXICO
 function analizarCodigo(codigoFuente) {
